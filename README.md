@@ -1,13 +1,26 @@
 <div align="center">
 
-<!-- Header Banner -->
+<!-- Header Banner & Greeting (Hacker Terminal + Caveat Font Ayush) -->
 <img src="./assets/header.svg" width="100%" alt="Hi there, I'm Ayush" />
+
+<!-- Dynamic Animated Typing Subtitle (Matrix Green) -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF66&center=true&vCenter=true&random=false&width=650&lines=%3E+Full-Stack+Developer+%26+AI+Systems+Engineer;%3E+Building+Autonomous+AI+Agents+%26+Neural+Tools;%3E+Architecting+Scalable+Cloud+Pipelines;%3E+Obsessed+with+First-Principle+Engineering" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<!-- Contact Links -->
+<!-- Social & Contact Badges (Hacker Obsidian & Neon Green) -->
 <p align="center">
-  <a href="mailto:thechampionguy100@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ayush-kumar-3a082542b/">LinkedIn</a>
+  <a href="mailto:thechampionguy100@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-thechampionguy100%40gmail.com-080c08?style=for-the-badge&logo=gmail&logoColor=00ff66&labelColor=050805" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/ayush-kumar-3a082542b/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Ayush_Kumar-080c08?style=for-the-badge&logo=linkedin&logoColor=00ff66&labelColor=050805" alt="LinkedIn" />
+  </a>
+  <a href="https://twitter.com/YOUR_TWITTER_HERE">
+    <img src="https://img.shields.io/badge/TWITTER-Follow-080c08?style=for-the-badge&logo=twitter&logoColor=00ff66&labelColor=050805" alt="Twitter" />
+  </a>
 </p>
 
 <!-- Visitor Counter (Matrix Green) -->
@@ -27,27 +40,31 @@
 
 ---
 
-### Tech Stack & Skills
+### 💻 Tech Stack & Skills
 
-#### Languages
+<img align="right" src="./assets/tech-side.svg" width="290" alt="Coder on Hill" />
+
+#### 🌐 Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,cpp,c,html,css,bash&theme=dark" height="32" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,cpp,c,html,css,bash&theme=dark" alt="Languages" />
 </p>
 
-#### Frameworks & Libraries
+#### ⚡ Frameworks & Libraries
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,tailwind,redux,fastapi,vite&theme=dark" height="32" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,tailwind,redux,fastapi,vite&theme=dark" alt="Frameworks" />
 </p>
 
-#### Databases & Cloud Infrastructure
+#### 🗄️ Databases & Cloud Infrastructure
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase,redis,docker,vercel&theme=dark" height="32" alt="Databases and Cloud" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase,redis,docker,vercel&theme=dark" alt="Databases and Cloud" />
 </p>
 
-#### Developer Tools & Environment
+#### 🔧 Developer Tools & Environment
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,figma,npm&theme=dark" height="32" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,figma,npm&theme=dark" alt="Tools" />
 </p>
+
+<br clear="all" />
 
 ---
 
@@ -112,9 +129,11 @@
 
 <div align="center">
 
-<p align="center">
-  <a href="mailto:thechampionguy100@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ayush-kumar-3a082542b/">LinkedIn</a>
-</p>
+[![Email](https://img.shields.io/badge/GMAIL-thechampionguy100%40gmail.com-080c08?style=for-the-badge&logo=gmail&logoColor=00ff66&labelColor=050805)](mailto:thechampionguy100@gmail.com)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-080c08?style=for-the-badge&logo=linkedin&logoColor=00ff66&labelColor=050805)](https://www.linkedin.com/in/ayush-kumar-3a082542b/)
+&nbsp;
+[![Twitter](https://img.shields.io/badge/TWITTER-Follow-080c08?style=for-the-badge&logo=twitter&logoColor=00ff66&labelColor=050805)](https://twitter.com/YOUR_TWITTER_HERE)
 
 <br/>
 <br/>
